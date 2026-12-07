@@ -1,0 +1,14 @@
+{
+  "name": "yes-payment-reliability-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock payment status API and reliability assessment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

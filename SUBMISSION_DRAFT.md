@@ -8,6 +8,7 @@
 I would expose `GET /api/payments/:paymentId`. The example uses fictional in-memory records so it can be demonstrated without a database or payment provider. In a real service, the handler would query a database and require the caller to be authorized to view that payment.
 
 The runnable implementation is in `src/server.js`. It returns `200` with the payment's ID, status, amount, currency, and creation time, or `404` for an unknown ID. The route does not accept or change payment state; payment status comes from the mock payment record. See `README.md` for setup and run instructions.
+The runnable implementation is in `src/server.js`. Its fictional sample amounts use whole XAF units. It returns `200` with the payment's ID, status, amount, currency, and creation time, or `404` for an unknown ID. The route does not accept or change payment state; payment status comes from the mock payment record. See `README.md` for setup and run instructions.
 
 A successful lookup returns `200` with the payment's ID, status, amount, and currency. An unknown ID returns `404`. The route does not accept or change payment state; payment status should come from the trusted payment record, not from caller-supplied values.
 

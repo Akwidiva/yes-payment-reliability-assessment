@@ -1,6 +1,7 @@
 # Mock Payment Reliability API
 
 A small Express project for the Mastercard Foundation Associates Program assessment. It uses fictional in-memory payments only; it does not connect to a payment provider or production system.
+A small Express project for the Mastercard Foundation Associates Program assessment. It uses fictional in-memory payments only; it does not connect to a payment provider or production system. Sample amounts are whole XAF units.
 
 ## Run locally
 

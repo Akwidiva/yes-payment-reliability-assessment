@@ -35,6 +35,7 @@ test("returns a mock payment and a not-found response for an unknown ID", async 
   assert.equal(foundResponse.status, 200);
   assert.equal(foundPayment.status, "succeeded");
   assert.equal(foundPayment.amount, 2500);
+  assert.equal(foundPayment.currency, "XAF");
 
   const missingResponse = await fetch(`${baseUrl}/api/payments/pay_missing`);
   assert.equal(missingResponse.status, 404);
